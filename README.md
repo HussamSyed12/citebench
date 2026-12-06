@@ -1,7 +1,5 @@
 # CiteBench
 
-> AI-assisted portfolio prototype; uses synthetic examples only.
-
 An evidence search engine and ranking evaluation lab. Take a query like **“plaiyer day-sevn retenton after first open”**, rank the relevant text, and trace every result to an exact line range in the source document. Compare the ranked output against labeled queries rather than relying on whether a demo answer sounds plausible.
 
 Built with the Python standard library. No API keys, model downloads, private documents, or services required.
