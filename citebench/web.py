@@ -47,8 +47,9 @@ def render(index: Index, query: str, mode: str, reports: dict[str, dict],
                          "".join(f'<td>{scores["average"][x]:.3f}</td>'
                                  for x in ("mrr", "recall", "ndcg")) + '</tr>'
                          for m, scores in reports[split].items())
+    current_page = ' aria-current="page"'
     split_links = " · ".join(f'<a href="/?{escape(urlencode({"q": query, "mode": mode, "split": s}))}'
-                             f'#evaluation"{" aria-current=\"page\"" if s == split else ""}>'
+                             f'#evaluation"{current_page if s == split else ""}>'
                              f'{s.title()}</a>' for s in reports)
     results = "".join(items) or ("<p>No matching passages.</p>" if query else
                                  "<p>Enter a query or try a benchmark-style example.</p>")
