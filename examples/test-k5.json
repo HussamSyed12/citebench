@@ -1,0 +1,651 @@
+{
+  "split": "test",
+  "k": 5,
+  "modes": {
+    "bm25": {
+      "average": {
+        "mrr": 0.9166666666666666,
+        "recall": 0.875,
+        "ndcg": 0.870854558501768
+      },
+      "queries": [
+        {
+          "id": "test-01",
+          "query": "plaiyer day-sevn retenton after first open",
+          "retrieved": [
+            "experiments:2",
+            "experiments:1",
+            "cache:1",
+            "delivery:3",
+            "releases:2"
+          ],
+          "relevance": {
+            "experiments:2": 3
+          },
+          "mrr": 1.0,
+          "recall": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "id": "test-02",
+          "query": "rollback when a staged region gets slower",
+          "retrieved": [
+            "telemetry:1",
+            "releases:1",
+            "experiments:3",
+            "graphics:1",
+            "experiments:2"
+          ],
+          "relevance": {
+            "releases:1": 3,
+            "telemetry:1": 2
+          },
+          "mrr": 1.0,
+          "recall": 1.0,
+          "ndcg": 0.8339912323981488
+        },
+        {
+          "id": "test-03",
+          "query": "were coin spenders actually paying customers",
+          "retrieved": [
+            "experiments:3",
+            "compute:2",
+            "telemetry:1"
+          ],
+          "relevance": {
+            "experiments:3": 3
+          },
+          "mrr": 1.0,
+          "recall": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "id": "test-04",
+          "query": "restore deleted orders from write ahead logs snapshot",
+          "retrieved": [
+            "databases:1",
+            "telemetry:2",
+            "experiments:1",
+            "access:2",
+            "releases:1"
+          ],
+          "relevance": {
+            "databases:1": 3
+          },
+          "mrr": 1.0,
+          "recall": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "id": "test-05",
+          "query": "stop accepting jobs before a worker dies",
+          "retrieved": [
+            "compute:1",
+            "compute:2",
+            "databases:1",
+            "databases:2",
+            "access:1"
+          ],
+          "relevance": {
+            "compute:1": 3,
+            "compute:2": 1
+          },
+          "mrr": 1.0,
+          "recall": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "id": "test-06",
+          "query": "rotatte expozed build credentails",
+          "retrieved": [
+            "access:2"
+          ],
+          "relevance": {
+            "access:2": 3
+          },
+          "mrr": 1.0,
+          "recall": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "id": "test-07",
+          "query": "top route slow request tail percentiles",
+          "retrieved": [
+            "telemetry:1",
+            "delivery:2"
+          ],
+          "relevance": {
+            "telemetry:1": 3,
+            "releases:1": 1
+          },
+          "mrr": 1.0,
+          "recall": 0.5,
+          "ndcg": 0.9173194127129571
+        },
+        {
+          "id": "test-08",
+          "query": "same webhook triggers twice how to avoid processing twice",
+          "retrieved": [
+            "delivery:1",
+            "graphics:2",
+            "delivery:3",
+            "compute:2",
+            "releases:1"
+          ],
+          "relevance": {
+            "delivery:3": 3,
+            "delivery:1": 2
+          },
+          "mrr": 1.0,
+          "recall": 1.0,
+          "ndcg": 0.7309292742059024
+        },
+        {
+          "id": "test-09",
+          "query": "hash mismatch after multipart object upload",
+          "retrieved": [
+            "storage:1",
+            "storage:2",
+            "cache:1",
+            "delivery:3",
+            "releases:2"
+          ],
+          "relevance": {
+            "storage:1": 3
+          },
+          "mrr": 1.0,
+          "recall": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "id": "test-10",
+          "query": "game event delayed before it shows in a report",
+          "retrieved": [
+            "telemetry:2",
+            "delivery:3",
+            "cache:2",
+            "releases:2",
+            "access:2"
+          ],
+          "relevance": {
+            "telemetry:2": 3
+          },
+          "mrr": 1.0,
+          "recall": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "id": "test-11",
+          "query": "hash identity to keep experiments consistent",
+          "retrieved": [
+            "storage:1",
+            "graphics:2",
+            "delivery:3",
+            "compute:2",
+            "releases:1"
+          ],
+          "relevance": {
+            "experiments:1": 3
+          },
+          "mrr": 0.0,
+          "recall": 0.0,
+          "ndcg": 0.0
+        },
+        {
+          "id": "test-12",
+          "query": "verify callback timestamp signature replay",
+          "retrieved": [
+            "delivery:2",
+            "cache:2",
+            "delivery:1",
+            "databases:1",
+            "delivery:3"
+          ],
+          "relevance": {
+            "delivery:2": 3,
+            "delivery:3": 1
+          },
+          "mrr": 1.0,
+          "recall": 1.0,
+          "ndcg": 0.9680147827042069
+        }
+      ]
+    },
+    "chargram": {
+      "average": {
+        "mrr": 0.9375,
+        "recall": 0.9166666666666666,
+        "ndcg": 0.8812020629731975
+      },
+      "queries": [
+        {
+          "id": "test-01",
+          "query": "plaiyer day-sevn retenton after first open",
+          "retrieved": [
+            "experiments:2",
+            "experiments:1",
+            "cache:1",
+            "experiments:3",
+            "storage:1"
+          ],
+          "relevance": {
+            "experiments:2": 3
+          },
+          "mrr": 1.0,
+          "recall": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "id": "test-02",
+          "query": "rollback when a staged region gets slower",
+          "retrieved": [
+            "telemetry:1",
+            "releases:1",
+            "experiments:2",
+            "delivery:2",
+            "delivery:1"
+          ],
+          "relevance": {
+            "releases:1": 3,
+            "telemetry:1": 2
+          },
+          "mrr": 1.0,
+          "recall": 1.0,
+          "ndcg": 0.8339912323981488
+        },
+        {
+          "id": "test-03",
+          "query": "were coin spenders actually paying customers",
+          "retrieved": [
+            "experiments:3",
+            "compute:2",
+            "databases:1",
+            "access:2",
+            "graphics:2"
+          ],
+          "relevance": {
+            "experiments:3": 3
+          },
+          "mrr": 1.0,
+          "recall": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "id": "test-04",
+          "query": "restore deleted orders from write ahead logs snapshot",
+          "retrieved": [
+            "databases:1",
+            "releases:2",
+            "telemetry:2",
+            "graphics:1",
+            "cache:2"
+          ],
+          "relevance": {
+            "databases:1": 3
+          },
+          "mrr": 1.0,
+          "recall": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "id": "test-05",
+          "query": "stop accepting jobs before a worker dies",
+          "retrieved": [
+            "compute:2",
+            "compute:1",
+            "access:1",
+            "access:2",
+            "databases:2"
+          ],
+          "relevance": {
+            "compute:1": 3,
+            "compute:2": 1
+          },
+          "mrr": 1.0,
+          "recall": 1.0,
+          "ndcg": 0.7098097413968655
+        },
+        {
+          "id": "test-06",
+          "query": "rotatte expozed build credentails",
+          "retrieved": [
+            "access:2",
+            "delivery:1",
+            "storage:2",
+            "experiments:1",
+            "graphics:2"
+          ],
+          "relevance": {
+            "access:2": 3
+          },
+          "mrr": 1.0,
+          "recall": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "id": "test-07",
+          "query": "top route slow request tail percentiles",
+          "retrieved": [
+            "telemetry:1",
+            "delivery:2",
+            "compute:1",
+            "graphics:1",
+            "access:1"
+          ],
+          "relevance": {
+            "telemetry:1": 3,
+            "releases:1": 1
+          },
+          "mrr": 1.0,
+          "recall": 0.5,
+          "ndcg": 0.9173194127129571
+        },
+        {
+          "id": "test-08",
+          "query": "same webhook triggers twice how to avoid processing twice",
+          "retrieved": [
+            "telemetry:2",
+            "graphics:1",
+            "telemetry:1",
+            "delivery:1",
+            "experiments:1"
+          ],
+          "relevance": {
+            "delivery:3": 3,
+            "delivery:1": 2
+          },
+          "mrr": 0.25,
+          "recall": 0.5,
+          "ndcg": 0.14528958646619142
+        },
+        {
+          "id": "test-09",
+          "query": "hash mismatch after multipart object upload",
+          "retrieved": [
+            "storage:1",
+            "cache:1",
+            "telemetry:2",
+            "storage:2",
+            "access:2"
+          ],
+          "relevance": {
+            "storage:1": 3
+          },
+          "mrr": 1.0,
+          "recall": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "id": "test-10",
+          "query": "game event delayed before it shows in a report",
+          "retrieved": [
+            "telemetry:2",
+            "experiments:2",
+            "compute:1",
+            "databases:1",
+            "delivery:2"
+          ],
+          "relevance": {
+            "telemetry:2": 3
+          },
+          "mrr": 1.0,
+          "recall": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "id": "test-11",
+          "query": "hash identity to keep experiments consistent",
+          "retrieved": [
+            "experiments:1",
+            "experiments:3",
+            "storage:2",
+            "experiments:2",
+            "telemetry:2"
+          ],
+          "relevance": {
+            "experiments:1": 3
+          },
+          "mrr": 1.0,
+          "recall": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "id": "test-12",
+          "query": "verify callback timestamp signature replay",
+          "retrieved": [
+            "delivery:2",
+            "experiments:1",
+            "delivery:1",
+            "databases:1",
+            "delivery:3"
+          ],
+          "relevance": {
+            "delivery:2": 3,
+            "delivery:3": 1
+          },
+          "mrr": 1.0,
+          "recall": 1.0,
+          "ndcg": 0.9680147827042069
+        }
+      ]
+    },
+    "hybrid": {
+      "average": {
+        "mrr": 1.0,
+        "recall": 0.9166666666666666,
+        "ndcg": 0.9213897833771441
+      },
+      "queries": [
+        {
+          "id": "test-01",
+          "query": "plaiyer day-sevn retenton after first open",
+          "retrieved": [
+            "experiments:2",
+            "experiments:1",
+            "cache:1",
+            "delivery:3",
+            "storage:1"
+          ],
+          "relevance": {
+            "experiments:2": 3
+          },
+          "mrr": 1.0,
+          "recall": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "id": "test-02",
+          "query": "rollback when a staged region gets slower",
+          "retrieved": [
+            "telemetry:1",
+            "releases:1",
+            "experiments:2",
+            "graphics:1",
+            "experiments:3"
+          ],
+          "relevance": {
+            "releases:1": 3,
+            "telemetry:1": 2
+          },
+          "mrr": 1.0,
+          "recall": 1.0,
+          "ndcg": 0.8339912323981488
+        },
+        {
+          "id": "test-03",
+          "query": "were coin spenders actually paying customers",
+          "retrieved": [
+            "experiments:3",
+            "compute:2",
+            "telemetry:1",
+            "databases:1",
+            "access:2"
+          ],
+          "relevance": {
+            "experiments:3": 3
+          },
+          "mrr": 1.0,
+          "recall": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "id": "test-04",
+          "query": "restore deleted orders from write ahead logs snapshot",
+          "retrieved": [
+            "databases:1",
+            "telemetry:2",
+            "experiments:1",
+            "access:2",
+            "releases:1"
+          ],
+          "relevance": {
+            "databases:1": 3
+          },
+          "mrr": 1.0,
+          "recall": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "id": "test-05",
+          "query": "stop accepting jobs before a worker dies",
+          "retrieved": [
+            "compute:1",
+            "compute:2",
+            "access:1",
+            "databases:1",
+            "databases:2"
+          ],
+          "relevance": {
+            "compute:1": 3,
+            "compute:2": 1
+          },
+          "mrr": 1.0,
+          "recall": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "id": "test-06",
+          "query": "rotatte expozed build credentails",
+          "retrieved": [
+            "access:2",
+            "delivery:1",
+            "storage:2",
+            "experiments:1",
+            "graphics:2"
+          ],
+          "relevance": {
+            "access:2": 3
+          },
+          "mrr": 1.0,
+          "recall": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "id": "test-07",
+          "query": "top route slow request tail percentiles",
+          "retrieved": [
+            "telemetry:1",
+            "delivery:2",
+            "compute:1",
+            "graphics:1",
+            "access:1"
+          ],
+          "relevance": {
+            "telemetry:1": 3,
+            "releases:1": 1
+          },
+          "mrr": 1.0,
+          "recall": 0.5,
+          "ndcg": 0.9173194127129571
+        },
+        {
+          "id": "test-08",
+          "query": "same webhook triggers twice how to avoid processing twice",
+          "retrieved": [
+            "delivery:1",
+            "telemetry:2",
+            "experiments:1",
+            "releases:1",
+            "graphics:2"
+          ],
+          "relevance": {
+            "delivery:3": 3,
+            "delivery:1": 2
+          },
+          "mrr": 1.0,
+          "recall": 0.5,
+          "ndcg": 0.3373519727104165
+        },
+        {
+          "id": "test-09",
+          "query": "hash mismatch after multipart object upload",
+          "retrieved": [
+            "storage:1",
+            "cache:1",
+            "storage:2",
+            "releases:2",
+            "delivery:3"
+          ],
+          "relevance": {
+            "storage:1": 3
+          },
+          "mrr": 1.0,
+          "recall": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "id": "test-10",
+          "query": "game event delayed before it shows in a report",
+          "retrieved": [
+            "telemetry:2",
+            "delivery:3",
+            "access:2",
+            "delivery:2",
+            "compute:1"
+          ],
+          "relevance": {
+            "telemetry:2": 3
+          },
+          "mrr": 1.0,
+          "recall": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "id": "test-11",
+          "query": "hash identity to keep experiments consistent",
+          "retrieved": [
+            "experiments:1",
+            "storage:1",
+            "telemetry:2",
+            "graphics:2",
+            "delivery:3"
+          ],
+          "relevance": {
+            "experiments:1": 3
+          },
+          "mrr": 1.0,
+          "recall": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "id": "test-12",
+          "query": "verify callback timestamp signature replay",
+          "retrieved": [
+            "delivery:2",
+            "delivery:1",
+            "cache:2",
+            "databases:1",
+            "delivery:3"
+          ],
+          "relevance": {
+            "delivery:2": 3,
+            "delivery:3": 1
+          },
+          "mrr": 1.0,
+          "recall": 1.0,
+          "ndcg": 0.9680147827042069
+        }
+      ]
+    }
+  }
+}
